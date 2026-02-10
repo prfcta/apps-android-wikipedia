@@ -3,6 +3,7 @@ package org.wikipedia.lesson03.homework
 import androidx.appcompat.widget.AppCompatImageView
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.button.MaterialButton
+import com.google.android.material.tabs.TabLayout
 import org.wikipedia.R
 
 val mainLogo = listOf(
@@ -27,7 +28,7 @@ val languagesList = listOf(
 )
 
 val pageIndicator = listOf(
-    AppCompatImageView::class.java,
+    TabLayout::class.java,
     R.id.view_onboarding_page_indicator,
 )
 
